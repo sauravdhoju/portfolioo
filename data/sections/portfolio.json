@@ -624,6 +624,95 @@
                             ]
                         }
                     }
+                },
+                {
+                    "id": 17,
+                    "categoryId": "category_apps",
+                    "img": "images/pictures/ETracko/logo.png",
+                    "faIcon": "",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://play.google.com/store/apps/details?id=com.sauravdhoju.expensetracker",
+                                "tooltipString": "Get it on Google Play",
+                                "faIcon": "fa-brands fa-google-play"
+                            },
+                            {
+                                "href": "https://etracko.sauravdhoju.com.np",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [
+                            "images/pictures/ETracko/1.jpg",
+                            "images/pictures/ETracko/2.jpg",
+                            "images/pictures/ETracko/3.jpg",
+                            "images/pictures/ETracko/4.jpg",
+                            "images/pictures/ETracko/5.jpg",
+                            "images/pictures/ETracko/6.jpg",
+                            "images/pictures/ETracko/7.jpg",
+                            "images/pictures/ETracko/8.jpg"
+                        ],
+                        "screenshotsAspectRatio": "9:16"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "ETracko – Expense Tracker",
+                            "text": "An <b>offline-first expense tracker</b> for Android, published on <b>Google Play</b> and built with <b>React Native</b> and <b>Expo</b>. It covers budgets with alerts, weekly to yearly reports, bills and recurring payments, savings goals and money lent. It supports <b>Nepali BS dates</b> and can optionally <b>detect transactions from bank SMS</b>, parsed only on the phone. No account is needed, and data stays on the device.",
+                            "tags": [
+                                "React Native",
+                                "Expo",
+                                "TypeScript",
+                                "Android",
+                                "Google Play"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": 18,
+                    "categoryId": "category_apps",
+                    "img": "images/pictures/Kutaksara/logo.png",
+                    "faIcon": "",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://kutakshar.netlify.app",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-link"
+                            }
+                        ],
+                        "screenshots": [
+                            "images/pictures/Kutaksara/1.jpg",
+                            "images/pictures/Kutaksara/2.jpg",
+                            "images/pictures/Kutaksara/3.jpg",
+                            "images/pictures/Kutaksara/4.jpg"
+                        ],
+                        "screenshotsAspectRatio": "9:16"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Kutaksara – Ranjana Monogram Studio",
+                            "text": "A web and Android app that turns a word typed in <b>Devanagari or English</b> into a <b>Kutakshar monogram</b> in the <b>Ranjana script</b>: letters stacked under one shared headbar and welded into a single vector path. Exports as <b>SVG or PNG</b>. Built with <b>React</b>, <b>Tailwind</b> and <b>Capacitor</b> on the front end, and a <b>FastAPI</b> rendering engine using <b>fontTools</b>, <b>HarfBuzz</b> and <b>Skia path operations</b>.",
+                            "tags": [
+                                "React",
+                                "TypeScript",
+                                "Tailwind",
+                                "Capacitor",
+                                "Python",
+                                "FastAPI",
+                                "Ranjana Script"
+                            ]
+                        }
+                    }
                 }
             ]
         }
